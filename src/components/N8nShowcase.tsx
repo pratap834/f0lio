@@ -19,12 +19,12 @@ export default function N8nShowcase() {
           </div>
 
           <a
-            href="https://n8n.prataps.dev"
+            href="https://n8n.pratapbuilds.me"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 font-mono text-xs text-text-muted hover:text-text-primary transition-colors"
           >
-            <span>n8n.prataps.dev</span>
+            <span>n8n.pratapbuilds.me</span>
             <span aria-hidden="true">↗</span>
           </a>
         </div>
@@ -91,7 +91,7 @@ export default function N8nShowcase() {
           {/* Action Buttons */}
           <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 flex-shrink-0">
             <a
-              href="https://n8n.prataps.dev"
+              href="https://n8n.pratapbuilds.me"
               target="_blank"
               rel="noopener noreferrer"
               className="px-3.5 py-1.5 rounded-md bg-[#F2F2F2] text-[#090909] font-medium text-xs hover:bg-[#E5E5E5] transition-colors inline-flex items-center gap-1"

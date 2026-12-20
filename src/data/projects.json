@@ -2,8 +2,8 @@
   {
     "id": "self-hosted-n8n",
     "title": "Self-Hosted n8n Workflow Automation",
-    "description": "Self-hosted deployment of n8n on an Oracle Cloud Infrastructure (OCI) compute instance at n8n.prataps.dev, running on Docker with PostgreSQL and automated SSL.",
-    "longDescription": "Configured and deployed a self-hosted instance of n8n workflow automation on an Oracle Cloud Infrastructure (OCI) compute instance with automated SSL/TLS certificates, custom domain routing (n8n.prataps.dev), and persistent PostgreSQL storage. Engineered to orchestrate complex multi-step automation pipelines, autonomous LLM agents, event-driven webhooks for machine learning inference, and seamless data synchronization across services.\n\nAccess is privately managed: If you want to access it, share an email to pratapsubramani@gmail.com or DM me.",
+    "description": "Self-hosted deployment of n8n on an Oracle Cloud Infrastructure (OCI) compute instance at n8n.pratapbuilds.me, running on Docker with PostgreSQL and automated SSL.",
+    "longDescription": "Configured and deployed a self-hosted instance of n8n workflow automation on an Oracle Cloud Infrastructure (OCI) compute instance with automated SSL/TLS certificates, custom domain routing (n8n.pratapbuilds.me), and persistent PostgreSQL storage. Engineered to orchestrate complex multi-step automation pipelines, autonomous LLM agents, event-driven webhooks for machine learning inference, and seamless data synchronization across services.\n\nAccess is privately managed: If you want to access it, share an email to pratapsubramani@gmail.com or DM me.",
     "thumbnail": "/images/projects/n8n-deployment.jpg",
     "tech": [
       "Oracle Cloud (OCI)",
@@ -14,8 +14,8 @@
       "SSL/TLS",
       "Webhooks"
     ],
-    "link": "https://n8n.prataps.dev",
-    "demo": "https://n8n.prataps.dev",
+    "link": "https://n8n.pratapbuilds.me",
+    "demo": "https://n8n.pratapbuilds.me",
     "github": "",
     "category": "Cloud & Automation",
     "keyFeatures": [
