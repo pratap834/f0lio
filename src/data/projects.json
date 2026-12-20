@@ -5,7 +5,15 @@
     "description": "Self-hosted deployment of n8n on an Oracle Cloud Infrastructure (OCI) compute instance at n8n.prataps.dev, running on Docker with PostgreSQL and automated SSL.",
     "longDescription": "Configured and deployed a self-hosted instance of n8n workflow automation on an Oracle Cloud Infrastructure (OCI) compute instance with automated SSL/TLS certificates, custom domain routing (n8n.prataps.dev), and persistent PostgreSQL storage. Engineered to orchestrate complex multi-step automation pipelines, autonomous LLM agents, event-driven webhooks for machine learning inference, and seamless data synchronization across services.\n\nAccess is privately managed: If you want to access it, share an email to pratapsubramani@gmail.com or DM me.",
     "thumbnail": "/images/projects/n8n-deployment.jpg",
-    "tech": ["Oracle Cloud (OCI)", "n8n", "Docker", "PostgreSQL", "Reverse Proxy", "SSL/TLS", "Webhooks"],
+    "tech": [
+      "Oracle Cloud (OCI)",
+      "n8n",
+      "Docker",
+      "PostgreSQL",
+      "Reverse Proxy",
+      "SSL/TLS",
+      "Webhooks"
+    ],
     "link": "https://n8n.prataps.dev",
     "demo": "https://n8n.prataps.dev",
     "github": "",
@@ -18,7 +26,14 @@
       "Real-time webhook triggers for ML model inference and notification pipelines",
       "Secure role-based access management with isolated credential stores"
     ],
-    "tags": ["Oracle Cloud", "OCI", "n8n", "Self-Hosted", "Automation", "Docker"],
+    "tags": [
+      "Oracle Cloud",
+      "OCI",
+      "n8n",
+      "Self-Hosted",
+      "Automation",
+      "Docker"
+    ],
     "status": "Live",
     "featured": true,
     "accessNote": "If you want to access it, share an email to pratapsubramani@gmail.com or DM me."
@@ -29,7 +44,17 @@
     "description": "Multi-tenant RAG platform featuring layered document ingestion (DOCX, OCR-supported PDF, PPTX), dense multilingual vector search, and selective Neo4j graph traversal.",
     "longDescription": "A multimodal Retrieval-Augmented Generation system engineered for enterprise document processing. Ingestion handles structured DOCX, page-by-page conditional OCR for scanned PDFs, PPTX slide decomposition, and tabular data with schema summarization. Retrieval pairs dense multilingual embeddings (BGE-M3 / E5) in Qdrant with selective entity-relationship traversal in Neo4j. Includes multi-tenant data isolation, a 6-tier deterministic precedence hierarchy for version updates, and a pre-generation confidence gate to eliminate ungrounded answers.",
     "thumbnail": "/images/projects/company-rag.jpg",
-    "tech": ["Python 3.11", "FastAPI", "Next.js 14", "Qdrant", "Neo4j", "PostgreSQL", "BGE-M3", "Docker", "Pytest"],
+    "tech": [
+      "Python 3.11",
+      "FastAPI",
+      "Next.js 14",
+      "Qdrant",
+      "Neo4j",
+      "PostgreSQL",
+      "BGE-M3",
+      "Docker",
+      "Pytest"
+    ],
     "github": "https://github.com/pratap834/CompanyRAG",
     "category": "AI & Systems",
     "keyFeatures": [
@@ -40,7 +65,14 @@
       "Retrieval confidence check to prevent hallucinations on out-of-scope queries",
       "Sub-50ms retrieval benchmarks validated with automated Pytest suites"
     ],
-    "tags": ["RAG", "FastAPI", "Qdrant", "Neo4j", "Docker", "Multimodal"],
+    "tags": [
+      "RAG",
+      "FastAPI",
+      "Qdrant",
+      "Neo4j",
+      "Docker",
+      "Multimodal"
+    ],
     "status": "Completed",
     "featured": true
   },
@@ -50,9 +82,16 @@
     "description": "A distraction-free sectional notepad with vintage stationery styling, debounced autosave, and serverless PostgreSQL persistence on the edge.",
     "longDescription": "An authentic, sectional notebook web application designed around classic desk stationery and Manila folder aesthetics. Features categorized folder tabs, instant in-section search, debounced autosave, print-optimized stylesheets, and plain-text export. Built with Next.js and @neondatabase/serverless for instant cold starts on Vercel Edge, backed by a local storage fallback layer for uninterrupted offline note-taking.",
     "thumbnail": "/images/projects/n0tes.jpg",
-    "tech": ["Next.js", "TypeScript", "Tailwind CSS", "NeonDB", "PostgreSQL", "Vercel Edge"],
-    "link": "https://n0tepad.prataps.dev",
-    "demo": "https://n0tepad.prataps.dev",
+    "tech": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "NeonDB",
+      "PostgreSQL",
+      "Vercel Edge"
+    ],
+    "link": "https://https://f0lio-nu.vercel.app/",
+    "demo": "https://https://f0lio-nu.vercel.app/",
     "github": "https://github.com/pratap834/n0tes",
     "category": "Web Platforms",
     "keyFeatures": [
@@ -62,7 +101,13 @@
       "Resilient local storage fallback for offline note-taking",
       "Print-optimized stylesheets and clean plain-text export"
     ],
-    "tags": ["Next.js", "NeonDB", "Serverless", "TypeScript", "PostgreSQL"],
+    "tags": [
+      "Next.js",
+      "NeonDB",
+      "Serverless",
+      "TypeScript",
+      "PostgreSQL"
+    ],
     "status": "Completed",
     "featured": true
   },
@@ -72,7 +117,14 @@
     "description": "A lightweight terminal CLI client connecting to the Titan AI Gateway with chunked HTTP streaming, persistent session history, and explicit file permissions.",
     "longDescription": "A minimal, installable Python command-line interface (titanian) for communicating with the Titan AI Gateway directly from the terminal. Features real-time token streaming, multi-line prompt editing, rich session history persisted via JSON Lines (JSONL), and an explicit file-permission security module that prompts before reading local files. Designed with minimal dependencies for smooth execution across PowerShell and POSIX terminals.",
     "thumbnail": "/images/projects/titanian.jpg",
-    "tech": ["Python", "CLI / REPL", "HTTP Streaming", "Titan AI Gateway", "JSONL", "PowerShell"],
+    "tech": [
+      "Python",
+      "CLI / REPL",
+      "HTTP Streaming",
+      "Titan AI Gateway",
+      "JSONL",
+      "PowerShell"
+    ],
     "github": "https://github.com/pratap834/Titanian",
     "category": "DevTools & Systems",
     "keyFeatures": [
@@ -82,7 +134,13 @@
       "Session context persistence using structured JSON Lines (JSONL)",
       "Low-dependency design tested on Windows PowerShell and bash environments"
     ],
-    "tags": ["Python", "CLI", "AI Gateway", "DevTools", "Streaming"],
+    "tags": [
+      "Python",
+      "CLI",
+      "AI Gateway",
+      "DevTools",
+      "Streaming"
+    ],
     "status": "Completed",
     "featured": true
   },
@@ -92,7 +150,17 @@
     "description": "Marketplace web application enabling VIT-AP students to buy, sell, and trade items within the campus community with real-time messaging capabilities",
     "longDescription": "Developed a marketplace web application enabling VIT-AP students to buy, sell, and trade items within the campus community with real-time messaging capabilities. Implemented secure authentication and authorization using Clerk with role-based access control for students and administrators, including email domain validation for campus-exclusive access. Designed and built RESTful APIs for post management, conversation handling, and user profiles with PostgreSQL database integration using Neon serverless architecture. Created responsive UI components with real-time message notifications, image upload functionality via Cloudinary, and dynamic filtering by categories and hostels. Integrated middleware for protected routes, onboarding workflows, and implemented error boundaries for robust error handling and improved user experience.",
     "thumbnail": "/images/projects/vitap-marketplace.jpg",
-    "tech": ["Next.js 14", "TypeScript", "React", "PostgreSQL", "Clerk Auth", "Tailwind CSS", "Cloudinary", "shadcn/ui", "Neon"],
+    "tech": [
+      "Next.js 14",
+      "TypeScript",
+      "React",
+      "PostgreSQL",
+      "Clerk Auth",
+      "Tailwind CSS",
+      "Cloudinary",
+      "shadcn/ui",
+      "Neon"
+    ],
     "link": "https://vitap-marketplace.vercel.app/",
     "github": "",
     "category": "Web Platforms",
@@ -104,7 +172,13 @@
     "description": "Hybrid CNN-Transformer architecture to analyze and classify skin textures with 82% test accuracy",
     "longDescription": "Implemented a Hybrid CNN-Transformer architecture combining convolutional layers for local features and transformer blocks for global context. Applied data preprocessing techniques including normalization and augmentation to improve generalization. Evaluated performance using accuracy and loss metrics; achieved 82% test accuracy.",
     "thumbnail": "/images/projects/skin-texture.jpg",
-    "tech": ["Python", "TensorFlow", "Keras", "NumPy", "Matplotlib"],
+    "tech": [
+      "Python",
+      "TensorFlow",
+      "Keras",
+      "NumPy",
+      "Matplotlib"
+    ],
     "github": "",
     "category": "Machine Learning",
     "featured": true
@@ -115,7 +189,14 @@
     "description": "AI-powered recommendation system for career suggestions using structured user profiling and LLM-based intent understanding",
     "longDescription": "Built a recommendation system for career suggestions using structured user profiling and data persistence mechanisms. Developed back-end using Flask and SQLAlchemy; managed analytics using AWS Lambda for performance reporting. Integrated Gemini API to enhance LLM-based intent understanding and improve recommendation accuracy.",
     "thumbnail": "/images/projects/career-chatbot.jpg",
-    "tech": ["Python", "Flask", "SQLAlchemy", "Gemini API", "AWS Lambda", "AWS EC2"],
+    "tech": [
+      "Python",
+      "Flask",
+      "SQLAlchemy",
+      "Gemini API",
+      "AWS Lambda",
+      "AWS EC2"
+    ],
     "github": "",
     "category": "Natural Language Processing",
     "featured": true
@@ -126,7 +207,14 @@
     "description": "Deployed sentiment models combining lexicon and transformer-based methods for scalable, real-time insights from web reviews",
     "longDescription": "Deployed sentiment models combining lexicon and transformer-based methods for scalable, real-time insights from web reviews. Automated real-time web scraping to collect datasets and support competitor analysis. Created interactive dashboards with trend visualizations for decision-making.",
     "thumbnail": "/images/projects/sentiment-platform.jpg",
-    "tech": ["Hugging Face Transformers", "VADER", "Beautiful Soup", "Scrapy", "RapidAPI", "Chart.js"],
+    "tech": [
+      "Hugging Face Transformers",
+      "VADER",
+      "Beautiful Soup",
+      "Scrapy",
+      "RapidAPI",
+      "Chart.js"
+    ],
     "github": "",
     "category": "Natural Language Processing",
     "featured": true
@@ -137,7 +225,14 @@
     "description": "LLM-powered itinerary generator with mapping and storytelling modules, integrating multi-source data for user personalization",
     "longDescription": "Developed an LLM-powered itinerary generator with mapping and storytelling modules, integrating multi-source data for user personalization. Enabled structured export of itineraries as PDFs for enhanced user experience and offline access.",
     "thumbnail": "/images/projects/trip-planner.jpg",
-    "tech": ["Gemini API", "Python", "Flask", "Google Maps API", "FPDF", "OpenAI API"],
+    "tech": [
+      "Gemini API",
+      "Python",
+      "Flask",
+      "Google Maps API",
+      "FPDF",
+      "OpenAI API"
+    ],
     "github": "",
     "category": "Machine Learning",
     "featured": true
@@ -148,7 +243,16 @@
     "description": "An AI-powered startup simulation platform that allows users to create, validate and iterate startup ideas through realistic AI-driven interactions. The platform simulates founders, investors, customers and market conditions, enabling users to evaluate business ideas before investing time or resources into real-world development.",
     "longDescription": "An AI-powered startup simulation platform that allows users to create, validate and iterate startup ideas through realistic AI-driven interactions. The platform simulates founders, investors, customers and market conditions, enabling users to evaluate business ideas before investing time or resources into real-world development. Built with Next.js and a FastAPI backend, the platform leverages LLM APIs to generate dynamic, context-aware feedback at every stage of the startup journey. PostgreSQL stores all simulation state, while Docker enables consistent deployment across environments.",
     "thumbnail": "/images/projects/ai-startup-simulator.jpg",
-    "tech": ["Next.js", "FastAPI", "Python", "PostgreSQL", "OpenAI", "Tailwind CSS", "TypeScript", "Docker"],
+    "tech": [
+      "Next.js",
+      "FastAPI",
+      "Python",
+      "PostgreSQL",
+      "OpenAI",
+      "Tailwind CSS",
+      "TypeScript",
+      "Docker"
+    ],
     "link": "",
     "github": "https://github.com/pratap834",
     "category": "AI",
@@ -166,7 +270,14 @@
       "Startup score",
       "Interactive startup evolution"
     ],
-    "tags": ["AI", "SaaS", "Simulation", "Enterprise", "Web App", "MVP"],
+    "tags": [
+      "AI",
+      "SaaS",
+      "Simulation",
+      "Enterprise",
+      "Web App",
+      "MVP"
+    ],
     "status": "Completed",
     "featured": true
   },
@@ -176,7 +287,14 @@
     "description": "An enterprise-grade AI-powered code generation platform designed for Oracle Cloud environments. The platform converts natural language requirements into structured enterprise code, accelerating software development while maintaining consistency, scalability and maintainability.",
     "longDescription": "An enterprise-grade AI-powered code generation platform designed for Oracle Cloud environments. The platform converts natural language requirements into structured enterprise code, accelerating software development while maintaining consistency, scalability and maintainability. Built with Next.js frontend and FastAPI backend, the platform integrates directly with Oracle Cloud services for deployment-ready output. Docker containers ensure reproducible builds, while PostgreSQL tracks project metadata and generated artifacts.",
     "thumbnail": "/images/projects/oracle-cloud-code-generator.jpg",
-    "tech": ["Oracle Cloud", "Python", "FastAPI", "Next.js", "TypeScript", "Docker"],
+    "tech": [
+      "Oracle Cloud",
+      "Python",
+      "FastAPI",
+      "Next.js",
+      "TypeScript",
+      "Docker"
+    ],
     "link": "",
     "github": "https://github.com/pratap834",
     "category": "Cloud",
@@ -193,7 +311,14 @@
       "AI-assisted software engineering",
       "Enterprise workflow automation"
     ],
-    "tags": ["AI", "DevTools", "Enterprise", "Cloud", "Code Generation", "Automation"],
+    "tags": [
+      "AI",
+      "DevTools",
+      "Enterprise",
+      "Cloud",
+      "Code Generation",
+      "Automation"
+    ],
     "status": "Completed",
     "featured": true
   },
@@ -203,7 +328,15 @@
     "description": "An AI-powered customer engagement platform developed for modern jewellery retail. The system assists customers through guided conversations, customer profiling, personalized recommendations and intelligent visual product discovery using multimodal AI.",
     "longDescription": "An AI-powered customer engagement platform developed for modern jewellery retail. The system assists customers through guided conversations, customer profiling, personalized recommendations and intelligent visual product discovery using multimodal AI. Built with a FastAPI backend and Next.js frontend, the platform integrates Florence and DINOv2 embeddings for visual search, FAISS for image retrieval, and PostgreSQL for customer profiles and conversation history.",
     "thumbnail": "/images/projects/tanishq-cx-platform.jpg",
-    "tech": ["FastAPI", "Next.js", "Python", "PostgreSQL", "Florence", "DINOv2", "FAISS"],
+    "tech": [
+      "FastAPI",
+      "Next.js",
+      "Python",
+      "PostgreSQL",
+      "Florence",
+      "DINOv2",
+      "FAISS"
+    ],
     "link": "",
     "github": "https://github.com/pratap834",
     "category": "AI",
@@ -221,7 +354,14 @@
       "Gold price integration",
       "Enterprise-ready architecture"
     ],
-    "tags": ["AI", "E-commerce", "Retail", "Multimodal", "Enterprise", "Computer Vision"],
+    "tags": [
+      "AI",
+      "E-commerce",
+      "Retail",
+      "Multimodal",
+      "Enterprise",
+      "Computer Vision"
+    ],
     "status": "Completed",
     "featured": true
   }

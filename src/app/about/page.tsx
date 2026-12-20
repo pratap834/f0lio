@@ -94,7 +94,7 @@ export default function AboutPage() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-text-primary text-background font-medium hover:bg-white transition-colors text-sm"
                   >
-                    View Resume ↗
+                    View Resume
                   </a>
                   <Link
                     href="/projects"
